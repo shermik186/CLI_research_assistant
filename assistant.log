@@ -1,8 +1,8 @@
-2026-06-10 17:55:03,491 - __main__ - INFO - Users input: what is today news from a sport world
-2026-06-10 17:55:03,491 - __main__ - INFO - Appended to history
-2026-06-10 17:55:03,492 - __main__ - INFO - Sending request to API
-2026-06-10 17:55:06,644 - __main__ - INFO - successful output given
-2026-06-10 17:55:22,583 - __main__ - INFO - Users input: i am interested in hockey, NHL
-2026-06-10 17:55:22,584 - __main__ - INFO - Appended to history
-2026-06-10 17:55:22,584 - __main__ - INFO - Sending request to API
-2026-06-10 17:55:24,595 - __main__ - INFO - successful output given
+2026-06-10 18:05:30,404 - __main__ - INFO - Users input: what is rag
+2026-06-10 18:05:30,404 - __main__ - INFO - Appended to history
+2026-06-10 18:05:30,405 - __main__ - INFO - Sending request to API
+2026-06-10 18:05:33,698 - __main__ - INFO - successful output given
+2026-06-10 18:05:54,649 - __main__ - INFO - Users input: qiut
+2026-06-10 18:05:54,650 - __main__ - INFO - Appended to history
+2026-06-10 18:05:54,650 - __main__ - INFO - Sending request to API
+2026-06-10 18:05:56,251 - __main__ - INFO - successful output given
