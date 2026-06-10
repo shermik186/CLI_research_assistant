@@ -1,6 +1,8 @@
-2026-06-10 09:54:41,998 - __main__ - INFO - Users input: How do you do
-2026-06-10 09:54:41,999 - __main__ - INFO - Appended to history
-2026-06-10 09:54:41,999 - __main__ - INFO - Sending request to API
-2026-06-10 09:54:44,801 - __main__ - INFO - successful output given
-2026-06-10 09:54:49,292 - __main__ - INFO - Users input: quit
-2026-06-10 09:54:49,292 - __main__ - INFO - quit
+2026-06-10 17:55:03,491 - __main__ - INFO - Users input: what is today news from a sport world
+2026-06-10 17:55:03,491 - __main__ - INFO - Appended to history
+2026-06-10 17:55:03,492 - __main__ - INFO - Sending request to API
+2026-06-10 17:55:06,644 - __main__ - INFO - successful output given
+2026-06-10 17:55:22,583 - __main__ - INFO - Users input: i am interested in hockey, NHL
+2026-06-10 17:55:22,584 - __main__ - INFO - Appended to history
+2026-06-10 17:55:22,584 - __main__ - INFO - Sending request to API
+2026-06-10 17:55:24,595 - __main__ - INFO - successful output given

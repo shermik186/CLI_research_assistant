@@ -1,5 +1,8 @@
 from assistant import get_response
 import logging
+import warnings
+
+
 
 
 
@@ -39,6 +42,22 @@ while True:
         logger.error(f"API call failed: {e}")
         break
 
-    history += response.output
-    print(response.output_text)
+    history.append(
+        {
+            "role":"assistant",
+            "content":response.output_text,
+        }
+    )
+
+
+    parsed = response.output_parsed
+    print(f"Summary: {parsed.summary}")
+    print("Key points:")
+    for point in parsed.key_points:
+        print(f"    -{point}")
+    print("Follow-ups:")
+    for followup in parsed.follow_ups:
+        print(f"    -{followup}")
+    print()
+
     logger.info("successful output given")
