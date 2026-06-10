@@ -1,0 +1,6 @@
+2026-06-10 09:54:41,998 - __main__ - INFO - Users input: How do you do
+2026-06-10 09:54:41,999 - __main__ - INFO - Appended to history
+2026-06-10 09:54:41,999 - __main__ - INFO - Sending request to API
+2026-06-10 09:54:44,801 - __main__ - INFO - successful output given
+2026-06-10 09:54:49,292 - __main__ - INFO - Users input: quit
+2026-06-10 09:54:49,292 - __main__ - INFO - quit
